@@ -9,27 +9,6 @@
  {
   "check": "missing",
   "severity": "info",
-  "target": "panel_trimestral:hipotecas_fincas_total_num",
-  "detail": "1.1% NaN",
-  "n": 50
- },
- {
-  "check": "missing",
-  "severity": "info",
-  "target": "panel_trimestral:hipotecas_viviendas_importe",
-  "detail": "1.1% NaN",
-  "n": 50
- },
- {
-  "check": "missing",
-  "severity": "info",
-  "target": "panel_trimestral:hipotecas_viviendas_num",
-  "detail": "1.1% NaN",
-  "n": 50
- },
- {
-  "check": "missing",
-  "severity": "info",
   "target": "panel_trimestral:precio_m2_mivau_tasado",
   "detail": "1.5% NaN",
   "n": 68
@@ -65,13 +44,6 @@
  {
   "check": "missing",
   "severity": "info",
-  "target": "panel_anual:edad_media",
-  "detail": "4.0% NaN",
-  "n": 52
- },
- {
-  "check": "missing",
-  "severity": "info",
   "target": "panel_anual:pib_pc",
   "detail": "7.3% NaN",
   "n": 95
@@ -101,14 +73,14 @@
   "check": "reconciliation",
   "severity": "info",
   "target": "nacional:hipotecas_viviendas_num",
-  "detail": "suma provincias vs total oficial: 0/86 trimestres con |dif|>0.5%; máx 0.000%",
+  "detail": "suma provincias vs total oficial: 0/87 trimestres con |dif|>0.5%; máx 0.000%",
   "n": 0
  },
  {
   "check": "reconciliation",
   "severity": "info",
   "target": "nacional:hipotecas_fincas_total_num",
-  "detail": "suma provincias vs total oficial: 0/86 trimestres con |dif|>0.5%; máx 0.000%",
+  "detail": "suma provincias vs total oficial: 0/87 trimestres con |dif|>0.5%; máx 0.000%",
   "n": 0
  },
  {
@@ -122,7 +94,7 @@
   "check": "reconciliation",
   "severity": "info",
   "target": "nacional:hipotecas_viviendas_importe",
-  "detail": "suma provincias vs total oficial: 0/86 trimestres con |dif|>0.5%; máx 0.000%",
+  "detail": "suma provincias vs total oficial: 0/87 trimestres con |dif|>0.5%; máx 0.000%",
   "n": 0
  }
 ]

@@ -7,8 +7,8 @@
   retraso_publicacion: ≈2 meses tras el mes de referencia; datos del último año provisionales
   url_documentacion: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736170236
   opcional: false
-  ultima_modificacion_origen: Mon Oct 26 09:00:00 CET 2026
-  fecha_extraccion: '2026-11-21T19:12:50Z'
+  ultima_modificacion_origen: Wed Nov 25 09:00:00 CET 2026
+  fecha_extraccion: '2026-11-30T19:15:17Z'
   series_ids:
   - HPT34513
   - HPT34514
@@ -372,8 +372,8 @@
   retraso_publicacion: ≈2 semanas tras el mes
   url_documentacion: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176802
   opcional: false
-  ultima_modificacion_origen: Fri Nov 13 09:00:00 CET 2026
-  fecha_extraccion: '2026-11-22T00:25:01Z'
+  ultima_modificacion_origen: Fri Nov 27 09:00:00 CET 2026
+  fecha_extraccion: '2026-11-30T19:16:15Z'
   series_ids:
   - IPC290750
   - IPC290751
@@ -448,8 +448,8 @@
   retraso_publicacion: ≈1-2 meses; datos recientes provisionales
   url_documentacion: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177095
   opcional: false
-  ultima_modificacion_origen: Thu Nov 12 09:00:00 CET 2026
-  fecha_extraccion: '2026-11-21T19:14:00Z'
+  ultima_modificacion_origen: Tue Nov 24 13:00:00 CET 2026
+  fecha_extraccion: '2026-11-30T19:17:00Z'
   series_ids:
   - ECP149180
   - ECP149219
@@ -594,8 +594,8 @@
   retraso_publicacion: ≈6 meses
   url_documentacion: null
   opcional: false
-  ultima_modificacion_origen: Tue Dec 02 11:00:00 CET 2025
-  fecha_extraccion: '2026-11-21T19:14:18Z'
+  ultima_modificacion_origen: Tue Nov 24 11:00:00 CET 2026
+  fecha_extraccion: '2026-11-30T19:17:19Z'
   series_ids:
   - IDB85660
   - IDB86233

@@ -1,0 +1,579 @@
+{
+ "started_at": "2026-11-30T19:14:30+00:00",
+ "mode": "update",
+ "filters": {
+  "source": null,
+  "dataset": null
+ },
+ "datasets": {
+  "ine_hipotecas": {
+   "source": "ine",
+   "ref": "3200",
+   "fetched": true,
+   "changed": true,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/ine/20261130/ine_hipotecas.json.gz",
+   "origin_last_modified": "Wed Nov 25 09:00:00 CET 2026",
+   "retrieved_at": "2026-11-30T19:15:17Z",
+   "notes": [],
+   "diff_vs_staging_anterior": {
+    "hipotecas_fincas_total_num": {
+     "new": 53,
+     "removed": 0,
+     "revised": 0,
+     "same": 15052
+    },
+    "hipotecas_viviendas_importe": {
+     "new": 53,
+     "removed": 0,
+     "revised": 0,
+     "same": 15052
+    },
+    "hipotecas_viviendas_num": {
+     "new": 53,
+     "removed": 0,
+     "revised": 0,
+     "same": 15052
+    }
+   },
+   "issues": [],
+   "staging": "actualizado"
+  },
+  "ine_etdp_compraventas": {
+   "source": "ine",
+   "ref": "6150",
+   "fetched": true,
+   "changed": false,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/ine/20261121/ine_etdp_compraventas.json.gz",
+   "origin_last_modified": "Tue Nov 17 09:00:00 CET 2026",
+   "retrieved_at": "2026-11-30T19:15:32Z",
+   "notes": [],
+   "staging": "sin cambios"
+  },
+  "ine_epa_paro": {
+   "source": "ine",
+   "ref": "65349",
+   "fetched": true,
+   "changed": false,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/ine/20261121/ine_epa_paro.json.gz",
+   "origin_last_modified": "Tue Oct 27 09:00:00 CET 2026",
+   "retrieved_at": "2026-11-30T19:16:03Z",
+   "notes": [],
+   "staging": "sin cambios"
+  },
+  "ine_ipc": {
+   "source": "ine",
+   "ref": "76136",
+   "fetched": true,
+   "changed": true,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/ine/20261130/ine_ipc.json.gz",
+   "origin_last_modified": "Fri Nov 27 09:00:00 CET 2026",
+   "retrieved_at": "2026-11-30T19:16:15Z",
+   "notes": [],
+   "diff_vs_staging_anterior": {
+    "ipc_indice": {
+     "new": 0,
+     "removed": 0,
+     "revised": 0,
+     "same": 5960
+    },
+    "ipc_var_anual": {
+     "new": 1,
+     "removed": 0,
+     "revised": 0,
+     "same": 5960
+    }
+   },
+   "issues": [],
+   "staging": "actualizado"
+  },
+  "ine_ecp_poblacion": {
+   "source": "ine",
+   "ref": "59591",
+   "fetched": true,
+   "changed": true,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/ine/20261130/ine_ecp_poblacion.json.gz",
+   "origin_last_modified": "Tue Nov 24 13:00:00 CET 2026",
+   "retrieved_at": "2026-11-30T19:17:00Z",
+   "notes": [],
+   "diff_vs_staging_anterior": {
+    "poblacion": {
+     "new": 0,
+     "removed": 0,
+     "revised": 212,
+     "same": 3074,
+     "examples": [
+      {
+       "geo": "00",
+       "ref": "2025-04-01",
+       "old": 49227868.0,
+       "new": 49236247.0
+      },
+      {
+       "geo": "00",
+       "ref": "2025-07-01",
+       "old": 49356442.0,
+       "new": 49358208.0
+      },
+      {
+       "geo": "00",
+       "ref": "2025-10-01",
+       "old": 49500091.0,
+       "new": 49521224.0
+      }
+     ]
+    },
+    "poblacion_extranjera": {
+     "new": 0,
+     "removed": 0,
+     "revised": 212,
+     "same": 3074,
+     "examples": [
+      {
+       "geo": "00",
+       "ref": "2025-04-01",
+       "old": 7004155.0,
+       "new": 7003392.0
+      },
+      {
+       "geo": "00",
+       "ref": "2025-07-01",
+       "old": 7091069.0,
+       "new": 7078958.0
+      },
+      {
+       "geo": "00",
+       "ref": "2025-10-01",
+       "old": 7194698.0,
+       "new": 7205340.0
+      }
+     ]
+    }
+   },
+   "issues": [],
+   "staging": "actualizado"
+  },
+  "ine_edad_media": {
+   "source": "ine",
+   "ref": "3199",
+   "fetched": true,
+   "changed": true,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/ine/20261130/ine_edad_media.json.gz",
+   "origin_last_modified": "Tue Nov 24 11:00:00 CET 2026",
+   "retrieved_at": "2026-11-30T19:17:19Z",
+   "notes": [],
+   "diff_vs_staging_anterior": {
+    "edad_media": {
+     "new": 53,
+     "removed": 0,
+     "revised": 0,
+     "same": 1272
+    }
+   },
+   "issues": [],
+   "staging": "actualizado"
+  },
+  "ine_cre_pib_pc": {
+   "source": "ine",
+   "ref": "82285",
+   "fetched": true,
+   "changed": false,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/ine/20261121/ine_cre_pib_pc.json.gz",
+   "origin_last_modified": "Wed Sep 30 11:00:00 CEST 2026",
+   "retrieved_at": "2026-11-30T19:17:36Z",
+   "notes": [],
+   "staging": "sin cambios"
+  },
+  "ine_ipv": {
+   "source": "ine",
+   "ref": "80270",
+   "fetched": true,
+   "changed": false,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/ine/20261121_191513/ine_ipv.json.gz",
+   "origin_last_modified": "Mon Sep 07 09:00:00 CEST 2026",
+   "retrieved_at": "2026-11-30T19:17:42Z",
+   "notes": [],
+   "staging": "sin cambios"
+  },
+  "ine_cntr_pib": {
+   "source": "ine",
+   "ref": "67821",
+   "fetched": true,
+   "changed": false,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/ine/20261121/ine_cntr_pib.json.gz",
+   "origin_last_modified": "Fri Oct 30 09:00:00 CET 2026",
+   "retrieved_at": "2026-11-30T19:17:44Z",
+   "notes": [],
+   "staging": "sin cambios"
+  },
+  "ine_cntr_pib_vol": {
+   "source": "ine",
+   "ref": "67822",
+   "fetched": true,
+   "changed": false,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/ine/20261121/ine_cntr_pib_vol.json.gz",
+   "origin_last_modified": "Fri Oct 30 09:00:00 CET 2026",
+   "retrieved_at": "2026-11-30T19:17:46Z",
+   "notes": [],
+   "staging": "sin cambios"
+  },
+  "ine_tasa_ahorro": {
+   "source": "ine",
+   "ref": "SERIE:CTNFSI11271,CTNFSI11270",
+   "fetched": true,
+   "changed": false,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/ine/20261122/ine_tasa_ahorro.json.gz",
+   "origin_last_modified": null,
+   "retrieved_at": "2026-11-30T19:17:47Z",
+   "notes": [],
+   "staging": "sin cambios"
+  },
+  "ine_mano_obra": {
+   "source": "ine",
+   "ref": "8377",
+   "fetched": true,
+   "changed": false,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/ine/20261121/ine_mano_obra.json.gz",
+   "origin_last_modified": null,
+   "retrieved_at": "2026-11-30T19:17:49Z",
+   "notes": [],
+   "staging": "sin cambios"
+  },
+  "eurostat_coste_construccion": {
+   "source": "eurostat",
+   "ref": "sts_copi_q",
+   "fetched": true,
+   "changed": false,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/eurostat/20261121/eurostat_coste_construccion.json.gz",
+   "origin_last_modified": "2026-11-30T11:00:00+0100",
+   "retrieved_at": "2026-11-30T19:17:51Z",
+   "notes": [],
+   "staging": "sin cambios"
+  },
+  "ecb_tipos": {
+   "source": "ecb",
+   "ref": "FM+MIR",
+   "fetched": true,
+   "changed": false,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/ecb/20261121/ecb_tipos.json.gz",
+   "origin_last_modified": null,
+   "retrieved_at": "2026-11-30T19:18:06Z",
+   "notes": [],
+   "staging": "sin cambios"
+  },
+  "mivau_valor_tasado": {
+   "source": "mivau",
+   "ref": "VDP006_01",
+   "fetched": true,
+   "changed": false,
+   "snapshot": "/home/runner/work/tfm-analitica-hipotecaria/tfm-analitica-hipotecaria/data/raw/mivau/20261122/mivau_valor_tasado.csv",
+   "origin_last_modified": "Thu, 17 Sep 2026 14:46:28 GMT",
+   "retrieved_at": "2026-11-30T19:18:07Z",
+   "notes": [],
+   "staging": "sin cambios"
+  }
+ },
+ "issues": [
+  {
+   "check": "fiscal_verificacion",
+   "severity": "info",
+   "target": "fiscalidad_vigencias",
+   "detail": "7 de 45 filas sin verificar",
+   "n": 7
+  },
+  {
+   "check": "fiscal_watch",
+   "severity": "warning",
+   "target": "BOE-A-1992-28740",
+   "detail": "revisión fiscal requerida: Ley 37/1992 del IVA actualizada en BOE 2026-11-25 > verificada 2026-11-22",
+   "n": null
+  },
+  {
+   "check": "fiscal_watch",
+   "severity": "warning",
+   "target": "BOE-A-1993-25359",
+   "detail": "revisión fiscal requerida: RDLeg 1/1993 Ley ITPAJD: tipo estatal 6 % (art. 11.1.a) con bonificación del 50 % para inmuebles situados en Ceuta o Melilla (art. 57 bis.3) actualizada en BOE 2026-11-26 > verificada 2026-11-22",
+   "n": null
+  },
+  {
+   "check": "missing",
+   "severity": "info",
+   "target": "panel_trimestral:compraventas_viviendas_num",
+   "detail": "9.2% NaN",
+   "n": 416
+  },
+  {
+   "check": "missing",
+   "severity": "info",
+   "target": "panel_trimestral:precio_m2_mivau_tasado",
+   "detail": "1.5% NaN",
+   "n": 68
+  },
+  {
+   "check": "missing",
+   "severity": "info",
+   "target": "panel_trimestral:ipv_general_indice",
+   "detail": "10.3% NaN",
+   "n": 466
+  },
+  {
+   "check": "missing",
+   "severity": "info",
+   "target": "panel_trimestral:indice_mano_obra_construccion",
+   "detail": "2.3% NaN",
+   "n": 104
+  },
+  {
+   "check": "missing",
+   "severity": "info",
+   "target": "panel_trimestral:tasa_ahorro_hogares",
+   "detail": "1.1% NaN",
+   "n": 50
+  },
+  {
+   "check": "missing",
+   "severity": "info",
+   "target": "panel_trimestral:tasa_ahorro_hogares_sa",
+   "detail": "1.1% NaN",
+   "n": 50
+  },
+  {
+   "check": "missing",
+   "severity": "info",
+   "target": "panel_anual:pib_pc",
+   "detail": "7.3% NaN",
+   "n": 95
+  },
+  {
+   "check": "jump",
+   "severity": "warning",
+   "target": "panel_trimestral:hipotecas_viviendas_num",
+   "detail": "7 saltos |Δlog|>6.0·MAD",
+   "n": 7
+  },
+  {
+   "check": "jump",
+   "severity": "warning",
+   "target": "panel_trimestral:compraventas_viviendas_num",
+   "detail": "7 saltos |Δlog|>6.0·MAD",
+   "n": 7
+  },
+  {
+   "check": "jump",
+   "severity": "warning",
+   "target": "panel_anual:pib_pc",
+   "detail": "1 saltos |Δlog|>6.0·MAD",
+   "n": 1
+  },
+  {
+   "check": "reconciliation",
+   "severity": "info",
+   "target": "nacional:hipotecas_viviendas_num",
+   "detail": "suma provincias vs total oficial: 0/87 trimestres con |dif|>0.5%; máx 0.000%",
+   "n": 0
+  },
+  {
+   "check": "reconciliation",
+   "severity": "info",
+   "target": "nacional:hipotecas_fincas_total_num",
+   "detail": "suma provincias vs total oficial: 0/87 trimestres con |dif|>0.5%; máx 0.000%",
+   "n": 0
+  },
+  {
+   "check": "reconciliation",
+   "severity": "info",
+   "target": "nacional:compraventas_viviendas_num",
+   "detail": "suma provincias vs total oficial: 0/79 trimestres con |dif|>0.5%; máx 0.000%",
+   "n": 0
+  },
+  {
+   "check": "reconciliation",
+   "severity": "info",
+   "target": "nacional:hipotecas_viviendas_importe",
+   "detail": "suma provincias vs total oficial: 0/87 trimestres con |dif|>0.5%; máx 0.000%",
+   "n": 0
+  }
+ ],
+ "changed_variables": [
+  "edad_media",
+  "hipotecas_fincas_total_num",
+  "hipotecas_viviendas_importe",
+  "hipotecas_viviendas_num",
+  "ipc_var_anual",
+  "poblacion",
+  "poblacion_extranjera"
+ ],
+ "models_to_recalibrate": {
+  "advisor.gbr_spread": [
+   "ipc_var_anual"
+  ],
+  "advisor.importe_medio": [
+   "hipotecas_viviendas_importe"
+  ],
+  "demand.rf_nacional": [
+   "hipotecas_viviendas_num"
+  ],
+  "demand.rf_provincial": [
+   "edad_media",
+   "hipotecas_viviendas_importe",
+   "hipotecas_viviendas_num",
+   "ipc_var_anual",
+   "poblacion",
+   "poblacion_extranjera"
+  ],
+  "econometrics.var": [
+   "hipotecas_viviendas_num"
+  ],
+  "econometrics.vecm": [
+   "hipotecas_viviendas_num"
+  ],
+  "forecasting.pob_ext": [
+   "poblacion_extranjera"
+  ],
+  "forecasting.poblacion": [
+   "poblacion"
+  ],
+  "nacional.weights": [
+   "poblacion"
+  ]
+ },
+ "fiscal_watch": [
+  {
+   "boe_id": "BOA-d-2005-90006",
+   "norma": "DLeg 1/2005 Texto refundido tributos cedidos de Aragón",
+   "fecha_actualizacion_boe": "2025-07-17",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  },
+  {
+   "boe_id": "BOC-j-2009-90008",
+   "norma": "DLeg 1/2009 Texto refundido tributos cedidos de Canarias",
+   "fecha_actualizacion_boe": "2026-08-14",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  },
+  {
+   "boe_id": "BOCL-h-2013-90254",
+   "norma": "DLeg 1/2013 Texto refundido tributos cedidos de Castilla y León",
+   "fecha_actualizacion_boe": "2024-07-17",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  },
+  {
+   "boe_id": "BOCM-m-2010-90068",
+   "norma": "DLeg 1/2010 Texto refundido tributos cedidos de la Comunidad de Madrid",
+   "fecha_actualizacion_boe": "2026-08-31",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  },
+  {
+   "boe_id": "BOCT-c-2008-90028",
+   "norma": "DLeg 62/2008 Texto refundido tributos cedidos de Cantabria",
+   "fecha_actualizacion_boe": "2026-05-14",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  },
+  {
+   "boe_id": "BOE-A-1992-28740",
+   "norma": "Ley 37/1992 del IVA",
+   "fecha_actualizacion_boe": "2026-11-25",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": true
+  },
+  {
+   "boe_id": "BOE-A-1993-25359",
+   "norma": "RDLeg 1/1993 Ley ITPAJD: tipo estatal 6 % (art. 11.1.a) con bonificación del 50 % para inmuebles situados en Ceuta o Melilla (art. 57 bis.3)",
+   "fecha_actualizacion_boe": "2026-11-26",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": true
+  },
+  {
+   "boe_id": "BOE-A-1998-8202",
+   "norma": "Ley 13/1997 tramo autonómico IRPF y tributos cedidos (C. Valenciana)",
+   "fecha_actualizacion_boe": "2026-09-18",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  },
+  {
+   "boe_id": "BOE-A-2011-10542",
+   "norma": "DLeg 1/2010 Texto refundido tributos cedidos de la Región de Murcia",
+   "fecha_actualizacion_boe": "2026-03-17",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  },
+  {
+   "boe_id": "BOE-A-2011-18161",
+   "norma": "DLeg 1/2011 Texto refundido tributos cedidos de Galicia",
+   "fecha_actualizacion_boe": "2026-05-04",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  },
+  {
+   "boe_id": "BOE-A-2014-1368",
+   "norma": "Ley 8/2013 de Medidas Tributarias de Castilla-La Mancha",
+   "fecha_actualizacion_boe": "2026-11-10",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  },
+  {
+   "boe_id": "BOE-A-2014-6925",
+   "norma": "DLeg 1/2014 Texto refundido tributos cedidos de las Illes Balears",
+   "fecha_actualizacion_boe": "2026-07-24",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  },
+  {
+   "boe_id": "BOE-A-2015-945",
+   "norma": "DLeg 2/2014 Texto refundido tributos cedidos del Principado de Asturias",
+   "fecha_actualizacion_boe": "2026-02-09",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  },
+  {
+   "boe_id": "BOE-A-2017-13750",
+   "norma": "Ley 10/2017 Texto refundido tributos cedidos de La Rioja",
+   "fecha_actualizacion_boe": "2026-10-29",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  },
+  {
+   "boe_id": "BOE-A-2018-8159",
+   "norma": "DLeg 1/2018 Texto refundido tributos cedidos de Extremadura",
+   "fecha_actualizacion_boe": "2026-11-12",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  },
+  {
+   "boe_id": "BOE-A-2021-17915",
+   "norma": "Ley 5/2021 de Tributos Cedidos de Andalucía",
+   "fecha_actualizacion_boe": "2026-01-16",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  },
+  {
+   "boe_id": "BOE-A-2024-6951",
+   "norma": "DLeg 1/2024 Código tributario de Cataluña (libro sexto)",
+   "fecha_actualizacion_boe": "2026-11-19",
+   "fecha_verificacion": "2026-11-22",
+   "revision_requerida": false
+  }
+ ],
+ "outputs": {
+  "panel_trimestral": [
+   4524,
+   27
+  ],
+  "panel_anual": [
+   1300,
+   12
+  ],
+  "panel_modelado": [
+   4524,
+   35
+  ],
+  "nacional_trimestral": [
+   99,
+   30
+  ]
+ },
+ "finished_at": "2026-11-30T19:18:21+00:00"
+}
