@@ -1,0 +1,17 @@
+{
+ "source": "Eurostat",
+ "dataset": "eurostat_coste_construccion",
+ "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_copi_q?geo=ES&indic_bt=COST&unit=I21&s_adj=NSA&format=JSON&lang=EN",
+ "updated": "2026-12-05T11:00:00+0100",
+ "label": "Construction producer prices or costs, new residential buildings - quarterly data",
+ "series_ids": [
+  "sts_copi_q:{'geo': 'ES', 'indic_bt': 'COST', 'unit': 'I21', 's_adj': 'NSA'}"
+ ],
+ "retrieved_at": "2026-12-07T19:37:15Z",
+ "licence": "Eurostat: reutilización libre citando la fuente (Decisión 2011/833/UE)",
+ "content_sha256": "98812437bca8af515dd0f20d75abbfd4bb67bb9202d2b3e873f0659ed9620eee",
+ "previous_snapshot": "data/raw/eurostat/20261121/eurostat_coste_construccion.json.gz",
+ "file": "eurostat_coste_construccion.json.gz",
+ "file_sha256": "3f50489fd24b9700f8fb2ffa4c887493e1410be9ef6d3893e4266e39e25d5a83",
+ "bytes": 5168
+}

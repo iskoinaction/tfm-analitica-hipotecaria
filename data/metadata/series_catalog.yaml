@@ -7,8 +7,8 @@
   retraso_publicacion: ≈2 meses tras el mes de referencia; datos del último año provisionales
   url_documentacion: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736170236
   opcional: false
-  ultima_modificacion_origen: Mon Oct 26 09:00:00 CET 2026
-  fecha_extraccion: '2026-11-21T19:12:50Z'
+  ultima_modificacion_origen: Wed Nov 25 09:00:00 CET 2026
+  fecha_extraccion: '2026-12-07T19:34:29Z'
   series_ids:
   - HPT34513
   - HPT34514
@@ -372,8 +372,8 @@
   retraso_publicacion: ≈2 semanas tras el mes
   url_documentacion: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176802
   opcional: false
-  ultima_modificacion_origen: Fri Nov 13 09:00:00 CET 2026
-  fecha_extraccion: '2026-11-22T00:25:01Z'
+  ultima_modificacion_origen: Fri Nov 27 09:00:00 CET 2026
+  fecha_extraccion: '2026-12-07T19:35:37Z'
   series_ids:
   - IPC290750
   - IPC290751
@@ -448,8 +448,8 @@
   retraso_publicacion: ≈1-2 meses; datos recientes provisionales
   url_documentacion: https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177095
   opcional: false
-  ultima_modificacion_origen: Thu Nov 12 09:00:00 CET 2026
-  fecha_extraccion: '2026-11-21T19:14:00Z'
+  ultima_modificacion_origen: Tue Nov 24 13:00:00 CET 2026
+  fecha_extraccion: '2026-12-07T19:36:24Z'
   series_ids:
   - ECP149180
   - ECP149219
@@ -594,8 +594,8 @@
   retraso_publicacion: ≈6 meses
   url_documentacion: null
   opcional: false
-  ultima_modificacion_origen: Tue Dec 02 11:00:00 CET 2025
-  fecha_extraccion: '2026-11-21T19:14:18Z'
+  ultima_modificacion_origen: Tue Nov 24 11:00:00 CET 2026
+  fecha_extraccion: '2026-12-07T19:36:43Z'
   series_ids:
   - IDB85660
   - IDB86233
@@ -763,8 +763,8 @@
   retraso_publicacion: ≈10 semanas
   url_documentacion: null
   opcional: false
-  ultima_modificacion_origen: Mon Sep 07 09:00:00 CEST 2026
-  fecha_extraccion: '2026-11-21T19:15:13Z'
+  ultima_modificacion_origen: Fri Dec 04 09:00:00 CET 2026
+  fecha_extraccion: '2026-12-07T19:37:07Z'
   series_ids:
   - IPV1209
   - IPV1392
@@ -949,8 +949,8 @@
   retraso_publicacion: ≈3 meses
   url_documentacion: https://ec.europa.eu/eurostat/databrowser/view/sts_copi_q/default/table
   opcional: false
-  ultima_modificacion_origen: 2026-11-21T11:00:00+0100
-  fecha_extraccion: '2026-11-21T19:11:53Z'
+  ultima_modificacion_origen: 2026-12-05T11:00:00+0100
+  fecha_extraccion: '2026-12-07T19:37:15Z'
   series_ids:
   - 'sts_copi_q:{''geo'': ''ES'', ''indic_bt'': ''COST'', ''unit'': ''I21'', ''s_adj'': ''NSA''}'
   vintages: 'No disponibles vía API: el INE/BCE solo sirven la última versión; cada snapshot raw es nuestro vintage. El INE marca cada dato como
@@ -979,7 +979,7 @@
   url_documentacion: https://data.ecb.europa.eu/
   opcional: false
   ultima_modificacion_origen: null
-  fecha_extraccion: '2026-11-21T19:11:53Z'
+  fecha_extraccion: '2026-12-07T19:37:47Z'
   series_ids:
   - FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
   - MIR/M.ES.B.A2C.A.C.A.2250.EUR.N

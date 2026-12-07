@@ -23,7 +23,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 01,2023,Araba/Álava,16,45.24,41709,336308,35006,Definitivo,Definitivo,Definitivo,Definitivo
 01,2024,Araba/Álava,16,45.47,43303,338594,36940,Definitivo,Provisional,Definitivo,Definitivo
 01,2025,Araba/Álava,16,45.67,,341961,39508,Definitivo,,Definitivo,Definitivo
-01,2026,Araba/Álava,16,,,344598,41238,,,Provisional,Provisional
+01,2026,Araba/Álava,16,45.88,,344637,41413,Definitivo,,Definitivo,Definitivo
 02,2002,Albacete,08,39.39,14190,365541,8523,Definitivo,Definitivo,Definitivo,Definitivo
 02,2003,Albacete,08,39.55,14595,370383,12267,Definitivo,Definitivo,Definitivo,Definitivo
 02,2004,Albacete,08,39.71,15409,374717,15493,Definitivo,Definitivo,Definitivo,Definitivo
@@ -48,7 +48,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 02,2023,Albacete,08,44.34,26261,387529,30673,Definitivo,Definitivo,Definitivo,Definitivo
 02,2024,Albacete,08,44.59,28089,389070,33334,Definitivo,Provisional,Definitivo,Definitivo
 02,2025,Albacete,08,44.83,,390751,36435,Definitivo,,Definitivo,Definitivo
-02,2026,Albacete,08,,,392967,39901,,,Provisional,Provisional
+02,2026,Albacete,08,44.99,,393492,40520,Definitivo,,Definitivo,Definitivo
 03,2002,Alicante/Alacant,10,39.38,15868,1478299,141178,Definitivo,Definitivo,Definitivo,Definitivo
 03,2003,Alicante/Alacant,10,39.56,16400,1542318,189848,Definitivo,Definitivo,Definitivo,Definitivo
 03,2004,Alicante/Alacant,10,39.73,17216,1602174,234632,Definitivo,Definitivo,Definitivo,Definitivo
@@ -73,7 +73,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 03,2023,Alicante/Alacant,10,44.3,23531,1955268,436502,Definitivo,Definitivo,Definitivo,Definitivo
 03,2024,Alicante/Alacant,10,44.34,24737,1993289,464601,Definitivo,Provisional,Definitivo,Definitivo
 03,2025,Alicante/Alacant,10,44.45,,2033566,497387,Definitivo,,Definitivo,Definitivo
-03,2026,Alicante/Alacant,10,,,2080383,534116,,,Provisional,Provisional
+03,2026,Alicante/Alacant,10,44.56,,2080991,535076,Definitivo,,Definitivo,Definitivo
 04,2002,Almería,01,36.55,16970,545531,46936,Definitivo,Definitivo,Definitivo,Definitivo
 04,2003,Almería,01,36.69,17668,560655,57701,Definitivo,Definitivo,Definitivo,Definitivo
 04,2004,Almería,01,36.82,18272,577427,69338,Definitivo,Definitivo,Definitivo,Definitivo
@@ -98,7 +98,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 04,2023,Almería,01,40.91,24082,753364,169446,Definitivo,Definitivo,Definitivo,Definitivo
 04,2024,Almería,01,41.16,25642,760964,172379,Definitivo,Provisional,Definitivo,Definitivo
 04,2025,Almería,01,41.38,,770554,178512,Definitivo,,Definitivo,Definitivo
-04,2026,Almería,01,,,782976,186850,,,Provisional,Provisional
+04,2026,Almería,01,41.59,,783609,187593,Definitivo,,Definitivo,Definitivo
 05,2002,Ávila,07,44.76,13561,163204,2315,Definitivo,Definitivo,Definitivo,Definitivo
 05,2003,Ávila,07,44.96,14157,163549,3345,Definitivo,Definitivo,Definitivo,Definitivo
 05,2004,Ávila,07,45.14,15269,164651,4303,Definitivo,Definitivo,Definitivo,Definitivo
@@ -123,7 +123,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 05,2023,Ávila,07,48.34,23259,159764,12868,Definitivo,Definitivo,Definitivo,Definitivo
 05,2024,Ávila,07,48.46,24436,160463,14293,Definitivo,Provisional,Definitivo,Definitivo
 05,2025,Ávila,07,48.51,,160738,15477,Definitivo,,Definitivo,Definitivo
-05,2026,Ávila,07,,,162222,17364,,,Provisional,Provisional
+05,2026,Ávila,07,48.54,,162327,17405,Definitivo,,Definitivo,Definitivo
 06,2002,Badajoz,11,39.26,11917,655020,5056,Definitivo,Definitivo,Definitivo,Definitivo
 06,2003,Badajoz,11,39.52,12738,656228,6583,Definitivo,Definitivo,Definitivo,Definitivo
 06,2004,Badajoz,11,39.72,13280,659640,8604,Definitivo,Definitivo,Definitivo,Definitivo
@@ -148,7 +148,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 06,2023,Badajoz,11,44.52,22332,666049,23762,Definitivo,Definitivo,Definitivo,Definitivo
 06,2024,Badajoz,11,44.82,23539,666029,26109,Definitivo,Provisional,Definitivo,Definitivo
 06,2025,Badajoz,11,45.12,,665155,27884,Definitivo,,Definitivo,Definitivo
-06,2026,Badajoz,11,,,666514,30794,,,Provisional,Provisional
+06,2026,Badajoz,11,45.38,,666731,31107,Definitivo,,Definitivo,Definitivo
 07,2002,Illes Balears,04,38.76,21837,845130,73356,Definitivo,Definitivo,Definitivo,Definitivo
 07,2003,Illes Balears,04,38.68,22109,883410,99094,Definitivo,Definitivo,Definitivo,Definitivo
 07,2004,Illes Balears,04,38.73,22975,912964,120761,Definitivo,Definitivo,Definitivo,Definitivo
@@ -173,7 +173,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 07,2023,Illes Balears,04,42.22,33900,1209906,247669,Definitivo,Definitivo,Definitivo,Definitivo
 07,2024,Illes Balears,04,42.38,36369,1231768,260727,Definitivo,Provisional,Definitivo,Definitivo
 07,2025,Illes Balears,04,42.53,38510,1249844,270891,Definitivo,Avance,Definitivo,Definitivo
-07,2026,Illes Balears,04,,,1260448,275161,,,Provisional,Provisional
+07,2026,Illes Balears,04,42.75,,1263555,278502,Definitivo,,Definitivo,Definitivo
 08,2002,Barcelona,09,40.52,21513,4835592,254773,Definitivo,Definitivo,Definitivo,Definitivo
 08,2003,Barcelona,09,40.48,22485,4956072,368387,Definitivo,Definitivo,Definitivo,Definitivo
 08,2004,Barcelona,09,40.47,23586,5052807,460143,Definitivo,Definitivo,Definitivo,Definitivo
@@ -198,7 +198,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 08,2023,Barcelona,09,43.43,35843,5797356,950707,Definitivo,Definitivo,Definitivo,Definitivo
 08,2024,Barcelona,09,43.58,37845,5877672,1015934,Definitivo,Provisional,Definitivo,Definitivo
 08,2025,Barcelona,09,43.72,,5959941,1075119,Definitivo,,Definitivo,Definitivo
-08,2026,Barcelona,09,,,6008506,1110160,,,Provisional,Provisional
+08,2026,Barcelona,09,43.91,,6010774,1111694,Definitivo,,Definitivo,Definitivo
 09,2002,Burgos,07,43,19557,349275,7836,Definitivo,Definitivo,Definitivo,Definitivo
 09,2003,Burgos,07,43.16,20855,352086,11084,Definitivo,Definitivo,Definitivo,Definitivo
 09,2004,Burgos,07,43.34,22161,354228,14056,Definitivo,Definitivo,Definitivo,Definitivo
@@ -223,7 +223,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 09,2023,Burgos,07,47.24,31561,357370,33150,Definitivo,Definitivo,Definitivo,Definitivo
 09,2024,Burgos,07,47.37,33782,359740,36123,Definitivo,Provisional,Definitivo,Definitivo
 09,2025,Burgos,07,47.48,,362663,39605,Definitivo,,Definitivo,Definitivo
-09,2026,Burgos,07,,,366607,43422,,,Provisional,Provisional
+09,2026,Burgos,07,47.55,,365319,42829,Definitivo,,Definitivo,Definitivo
 10,2002,Cáceres,11,41.25,12137,402775,7253,Definitivo,Definitivo,Definitivo,Definitivo
 10,2003,Cáceres,11,41.55,12841,404127,8661,Definitivo,Definitivo,Definitivo,Definitivo
 10,2004,Cáceres,11,41.8,14144,404734,9793,Definitivo,Definitivo,Definitivo,Definitivo
@@ -248,7 +248,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 10,2023,Cáceres,11,47.15,26529,388257,15680,Definitivo,Definitivo,Definitivo,Definitivo
 10,2024,Cáceres,11,47.41,27975,388652,17119,Definitivo,Provisional,Definitivo,Definitivo
 10,2025,Cáceres,11,47.67,,388190,18672,Definitivo,,Definitivo,Definitivo
-10,2026,Cáceres,11,,,388894,20698,,,Provisional,Provisional
+10,2026,Cáceres,11,47.87,,389249,20835,Definitivo,,Definitivo,Definitivo
 11,2002,Cádiz,01,36.41,13718,1118783,13171,Definitivo,Definitivo,Definitivo,Definitivo
 11,2003,Cádiz,01,36.71,14409,1130549,16553,Definitivo,Definitivo,Definitivo,Definitivo
 11,2004,Cádiz,01,36.96,15566,1144129,20049,Definitivo,Definitivo,Definitivo,Definitivo
@@ -273,7 +273,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 11,2023,Cádiz,01,43.01,21317,1254866,59681,Definitivo,Definitivo,Definitivo,Definitivo
 11,2024,Cádiz,01,43.37,23006,1258730,63976,Definitivo,Provisional,Definitivo,Definitivo
 11,2025,Cádiz,01,43.75,,1261420,68798,Definitivo,,Definitivo,Definitivo
-11,2026,Cádiz,01,,,1266580,74062,,,Provisional,Provisional
+11,2026,Cádiz,01,44.1,,1267089,74778,Definitivo,,Definitivo,Definitivo
 12,2002,Castellón/Castelló,10,40.28,20011,487557,26320,Definitivo,Definitivo,Definitivo,Definitivo
 12,2003,Castellón/Castelló,10,40.17,20407,504094,38761,Definitivo,Definitivo,Definitivo,Definitivo
 12,2004,Castellón/Castelló,10,40.12,20808,518182,49501,Definitivo,Definitivo,Definitivo,Definitivo
@@ -298,7 +298,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 12,2023,Castellón/Castelló,10,44.01,29047,604086,100968,Definitivo,Definitivo,Definitivo,Definitivo
 12,2024,Castellón/Castelló,10,44.15,29474,615188,109014,Definitivo,Provisional,Definitivo,Definitivo
 12,2025,Castellón/Castelló,10,44.28,,627620,118810,Definitivo,,Definitivo,Definitivo
-12,2026,Castellón/Castelló,10,,,641036,128035,,,Provisional,Provisional
+12,2026,Castellón/Castelló,10,44.39,,641108,128034,Definitivo,,Definitivo,Definitivo
 13,2002,Ciudad Real,08,40.21,14640,479146,8265,Definitivo,Definitivo,Definitivo,Definitivo
 13,2003,Ciudad Real,08,40.38,15922,483315,12548,Definitivo,Definitivo,Definitivo,Definitivo
 13,2004,Ciudad Real,08,40.53,16994,488058,16362,Definitivo,Definitivo,Definitivo,Definitivo
@@ -323,7 +323,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 13,2023,Ciudad Real,08,44.75,25101,491927,34873,Definitivo,Definitivo,Definitivo,Definitivo
 13,2024,Ciudad Real,08,44.99,26169,492948,37441,Definitivo,Provisional,Definitivo,Definitivo
 13,2025,Ciudad Real,08,45.19,,494848,40948,Definitivo,,Definitivo,Definitivo
-13,2026,Ciudad Real,08,,,498061,44847,,,Provisional,Provisional
+13,2026,Ciudad Real,08,45.37,,498503,45202,Definitivo,,Definitivo,Definitivo
 14,2002,Córdoba,01,38.87,12006,762179,5651,Definitivo,Definitivo,Definitivo,Definitivo
 14,2003,Córdoba,01,39.11,13095,766005,8230,Definitivo,Definitivo,Definitivo,Definitivo
 14,2004,Córdoba,01,39.32,14160,770517,10404,Definitivo,Definitivo,Definitivo,Definitivo
@@ -348,7 +348,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 14,2023,Córdoba,01,44.37,22144,775002,26005,Definitivo,Definitivo,Definitivo,Definitivo
 14,2024,Córdoba,01,44.65,24189,774313,28190,Definitivo,Provisional,Definitivo,Definitivo
 14,2025,Córdoba,01,44.95,,773163,30226,Definitivo,,Definitivo,Definitivo
-14,2026,Córdoba,01,,,774447,33424,,,Provisional,Provisional
+14,2026,Córdoba,01,45.2,,775985,34467,Definitivo,,Definitivo,Definitivo
 15,2002,A Coruña,12,42.49,14825,1096079,12270,Definitivo,Definitivo,Definitivo,Definitivo
 15,2003,A Coruña,12,42.8,15812,1100954,16226,Definitivo,Definitivo,Definitivo,Definitivo
 15,2004,A Coruña,12,43.08,16963,1104699,19304,Definitivo,Definitivo,Definitivo,Definitivo
@@ -373,7 +373,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 15,2023,A Coruña,12,47.84,29532,1123884,55136,Definitivo,Definitivo,Definitivo,Definitivo
 15,2024,A Coruña,12,48.03,31025,1128449,62235,Definitivo,Provisional,Definitivo,Definitivo
 15,2025,A Coruña,12,48.17,,1135623,71170,Definitivo,,Definitivo,Definitivo
-15,2026,A Coruña,12,,,1143397,79352,,,Provisional,Provisional
+15,2026,A Coruña,12,48.3,,1143732,79568,Definitivo,,Definitivo,Definitivo
 16,2002,Cuenca,08,43.55,13638,199650,4895,Definitivo,Definitivo,Definitivo,Definitivo
 16,2003,Cuenca,08,43.63,14518,201189,7184,Definitivo,Definitivo,Definitivo,Definitivo
 16,2004,Cuenca,08,43.69,16023,203133,9316,Definitivo,Definitivo,Definitivo,Definitivo
@@ -398,7 +398,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 16,2023,Cuenca,08,46.32,29411,198436,26222,Definitivo,Definitivo,Definitivo,Definitivo
 16,2024,Cuenca,08,46.44,30036,199025,27972,Definitivo,Provisional,Definitivo,Definitivo
 16,2025,Cuenca,08,46.49,,199859,29774,Definitivo,,Definitivo,Definitivo
-16,2026,Cuenca,08,,,201080,31505,,,Provisional,Provisional
+16,2026,Cuenca,08,46.51,,201393,31883,Definitivo,,Definitivo,Definitivo
 17,2002,Girona,09,40.59,22806,568690,42372,Definitivo,Definitivo,Definitivo,Definitivo
 17,2003,Girona,09,40.48,23554,593087,59002,Definitivo,Definitivo,Definitivo,Definitivo
 17,2004,Girona,09,40.34,24600,618291,75077,Definitivo,Definitivo,Definitivo,Definitivo
@@ -423,7 +423,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 17,2023,Girona,09,42.77,35749,808672,171482,Definitivo,Definitivo,Definitivo,Definitivo
 17,2024,Girona,09,42.92,37363,821108,177636,Definitivo,Provisional,Definitivo,Definitivo
 17,2025,Girona,09,43.15,,830429,181899,Definitivo,,Definitivo,Definitivo
-17,2026,Girona,09,,,838182,183481,,,Provisional,Provisional
+17,2026,Girona,09,43.4,,839047,184738,Definitivo,,Definitivo,Definitivo
 18,2002,Granada,01,38.34,12505,821889,14473,Definitivo,Definitivo,Definitivo,Definitivo
 18,2003,Granada,01,38.56,13362,831320,20280,Definitivo,Definitivo,Definitivo,Definitivo
 18,2004,Granada,01,38.76,14112,842810,25745,Definitivo,Definitivo,Definitivo,Definitivo
@@ -448,7 +448,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 18,2023,Granada,01,43.39,22139,934072,77605,Definitivo,Definitivo,Definitivo,Definitivo
 18,2024,Granada,01,43.65,23122,939741,81238,Definitivo,Provisional,Definitivo,Definitivo
 18,2025,Granada,01,43.92,,945797,86233,Definitivo,,Definitivo,Definitivo
-18,2026,Granada,01,,,956078,92433,,,Provisional,Provisional
+18,2026,Granada,01,44.12,,957055,93618,Definitivo,,Definitivo,Definitivo
 19,2002,Guadalajara,08,41.06,16959,175769,7039,Definitivo,Definitivo,Definitivo,Definitivo
 19,2003,Guadalajara,08,40.89,17579,183879,10419,Definitivo,Definitivo,Definitivo,Definitivo
 19,2004,Guadalajara,08,40.61,17935,193139,13847,Definitivo,Definitivo,Definitivo,Definitivo
@@ -473,7 +473,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 19,2023,Guadalajara,08,42.29,24492,275082,41407,Definitivo,Definitivo,Definitivo,Definitivo
 19,2024,Guadalajara,08,42.5,25146,280225,44851,Definitivo,Provisional,Definitivo,Definitivo
 19,2025,Guadalajara,08,42.66,,285839,47970,Definitivo,,Definitivo,Definitivo
-19,2026,Guadalajara,08,,,291593,50278,,,Provisional,Provisional
+19,2026,Guadalajara,08,42.86,,291719,50458,Definitivo,,Definitivo,Definitivo
 20,2002,Gipuzkoa,16,41.68,22769,673594,10071,Definitivo,Definitivo,Definitivo,Definitivo
 20,2003,Gipuzkoa,16,41.9,23506,676778,13900,Definitivo,Definitivo,Definitivo,Definitivo
 20,2004,Gipuzkoa,16,42.08,24922,680750,17800,Definitivo,Definitivo,Definitivo,Definitivo
@@ -498,7 +498,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 20,2023,Gipuzkoa,16,45.77,39026,726712,66111,Definitivo,Definitivo,Definitivo,Definitivo
 20,2024,Gipuzkoa,16,45.94,40838,729722,70451,Definitivo,Provisional,Definitivo,Definitivo
 20,2025,Gipuzkoa,16,46.13,,733149,74616,Definitivo,,Definitivo,Definitivo
-20,2026,Gipuzkoa,16,,,735379,76795,,,Provisional,Provisional
+20,2026,Gipuzkoa,16,46.32,,735560,76997,Definitivo,,Definitivo,Definitivo
 21,2002,Huelva,01,37.79,14010,463863,8321,Definitivo,Definitivo,Definitivo,Definitivo
 21,2003,Huelva,01,38.01,14964,468682,11492,Definitivo,Definitivo,Definitivo,Definitivo
 21,2004,Huelva,01,38.2,16195,473452,14155,Definitivo,Definitivo,Definitivo,Definitivo
@@ -523,7 +523,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 21,2023,Huelva,01,42.77,24705,534084,56445,Definitivo,Definitivo,Definitivo,Definitivo
 21,2024,Huelva,01,43.09,26224,535734,58574,Definitivo,Provisional,Definitivo,Definitivo
 21,2025,Huelva,01,43.38,,538789,62146,Definitivo,,Definitivo,Definitivo
-21,2026,Huelva,01,,,542512,65884,,,Provisional,Provisional
+21,2026,Huelva,01,43.67,,542241,65883,Definitivo,,Definitivo,Definitivo
 22,2002,Huesca,02,44.07,19295,206712,6660,Definitivo,Definitivo,Definitivo,Definitivo
 22,2003,Huesca,02,44.05,20409,209449,9526,Definitivo,Definitivo,Definitivo,Definitivo
 22,2004,Huesca,02,44.05,21296,211743,12070,Definitivo,Definitivo,Definitivo,Definitivo
@@ -548,7 +548,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 22,2023,Huesca,02,45.73,36296,226878,31926,Definitivo,Definitivo,Definitivo,Definitivo
 22,2024,Huesca,02,45.84,38714,228519,33849,Definitivo,Provisional,Definitivo,Definitivo
 22,2025,Huesca,02,45.93,,230087,35759,Definitivo,,Definitivo,Definitivo
-22,2026,Huesca,02,,,233011,38543,,,Provisional,Provisional
+22,2026,Huesca,02,45.99,,233130,38639,Definitivo,,Definitivo,Definitivo
 23,2002,Jaén,01,38.75,11767,643821,4920,Definitivo,Definitivo,Definitivo,Definitivo
 23,2003,Jaén,01,39,13457,646844,7181,Definitivo,Definitivo,Definitivo,Definitivo
 23,2004,Jaén,01,39.22,13981,649924,9092,Definitivo,Definitivo,Definitivo,Definitivo
@@ -573,7 +573,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 23,2023,Jaén,01,44.52,21027,620637,19985,Definitivo,Definitivo,Definitivo,Definitivo
 23,2024,Jaén,01,44.79,23321,619055,22342,Definitivo,Provisional,Definitivo,Definitivo
 23,2025,Jaén,01,45.07,,618143,25569,Definitivo,,Definitivo,Definitivo
-23,2026,Jaén,01,,,619033,29573,,,Provisional,Provisional
+23,2026,Jaén,01,45.31,,619375,29974,Definitivo,,Definitivo,Definitivo
 24,2002,León,07,44.47,14888,487511,8026,Definitivo,Definitivo,Definitivo,Definitivo
 24,2003,León,07,44.78,15540,487393,9683,Definitivo,Definitivo,Definitivo,Definitivo
 24,2004,León,07,45.06,16281,487073,10893,Definitivo,Definitivo,Definitivo,Definitivo
@@ -598,7 +598,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 24,2023,León,07,49.82,27135,448573,23398,Definitivo,Definitivo,Definitivo,Definitivo
 24,2024,León,07,50.03,27837,447802,25051,Definitivo,Provisional,Definitivo,Definitivo
 24,2025,León,07,50.16,,448030,28693,Definitivo,,Definitivo,Definitivo
-24,2026,León,07,,,449839,32026,,,Provisional,Provisional
+24,2026,León,07,50.28,,450349,32594,Definitivo,,Definitivo,Definitivo
 25,2002,Lleida,09,42.33,22494,363190,14874,Definitivo,Definitivo,Definitivo,Definitivo
 25,2003,Lleida,09,42.25,23785,371137,22073,Definitivo,Definitivo,Definitivo,Definitivo
 25,2004,Lleida,09,42.11,24398,380554,30080,Definitivo,Definitivo,Definitivo,Definitivo
@@ -623,7 +623,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 25,2023,Lleida,09,43.76,33718,447343,88356,Definitivo,Definitivo,Definitivo,Definitivo
 25,2024,Lleida,09,43.94,36496,451707,91815,Definitivo,Provisional,Definitivo,Definitivo
 25,2025,Lleida,09,44,,458226,98146,Definitivo,,Definitivo,Definitivo
-25,2026,Lleida,09,,,465028,103754,,,Provisional,Provisional
+25,2026,Lleida,09,44.08,,465772,104500,Definitivo,,Definitivo,Definitivo
 26,2002,La Rioja,17,41.76,19791,277993,14243,Definitivo,Definitivo,Definitivo,Definitivo
 26,2003,La Rioja,17,41.73,20933,284609,19928,Definitivo,Definitivo,Definitivo,Definitivo
 26,2004,La Rioja,17,41.7,21689,291082,24852,Definitivo,Definitivo,Definitivo,Definitivo
@@ -648,7 +648,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 26,2023,La Rioja,17,45.07,32361,322282,44336,Definitivo,Definitivo,Definitivo,Definitivo
 26,2024,La Rioja,17,45.28,33886,324184,46734,Definitivo,Provisional,Definitivo,Definitivo
 26,2025,La Rioja,17,45.45,35588,326803,48436,Definitivo,Avance,Definitivo,Definitivo
-26,2026,La Rioja,17,,,329574,50868,,,Provisional,Provisional
+26,2026,La Rioja,17,45.64,,329817,51078,Definitivo,,Definitivo,Definitivo
 27,2002,Lugo,12,46.36,13497,357303,3905,Definitivo,Definitivo,Definitivo,Definitivo
 27,2003,Lugo,12,46.66,14440,355702,4847,Definitivo,Definitivo,Definitivo,Definitivo
 27,2004,Lugo,12,46.9,15477,354345,5652,Definitivo,Definitivo,Definitivo,Definitivo
@@ -673,7 +673,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 27,2023,Lugo,12,50.48,28921,324267,19759,Definitivo,Definitivo,Definitivo,Definitivo
 27,2024,Lugo,12,50.5,30113,325048,22584,Definitivo,Provisional,Definitivo,Definitivo
 27,2025,Lugo,12,50.5,,326022,25964,Definitivo,,Definitivo,Definitivo
-27,2026,Lugo,12,,,327963,29371,,,Provisional,Provisional
+27,2026,Lugo,12,50.47,,328115,29540,Definitivo,,Definitivo,Definitivo
 28,2002,Madrid,13,39.02,23904,5478405,401774,Definitivo,Definitivo,Definitivo,Definitivo
 28,2003,Madrid,13,39,24973,5638827,535828,Definitivo,Definitivo,Definitivo,Definitivo
 28,2004,Madrid,13,39.05,26394,5766566,642340,Definitivo,Definitivo,Definitivo,Definitivo
@@ -698,7 +698,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 28,2023,Madrid,13,43.09,42594,6871903,1041889,Definitivo,Definitivo,Definitivo,Definitivo
 28,2024,Madrid,13,43.25,45128,7009268,1123731,Definitivo,Provisional,Definitivo,Definitivo
 28,2025,Madrid,13,43.42,47220,7113886,1181319,Definitivo,Avance,Definitivo,Definitivo
-28,2026,Madrid,13,,,7168399,1204087,,,Provisional,Provisional
+28,2026,Madrid,13,43.66,,7162167,1196557,Definitivo,,Definitivo,Definitivo
 29,2002,Málaga,01,37.89,13587,1302638,93308,Definitivo,Definitivo,Definitivo,Definitivo
 29,2003,Málaga,01,38.1,14470,1338402,115307,Definitivo,Definitivo,Definitivo,Definitivo
 29,2004,Málaga,01,38.26,15649,1373760,136306,Definitivo,Definitivo,Definitivo,Definitivo
@@ -723,7 +723,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 29,2023,Málaga,01,43.03,23299,1752728,314360,Definitivo,Definitivo,Definitivo,Definitivo
 29,2024,Málaga,01,43.26,24577,1774701,328513,Definitivo,Provisional,Definitivo,Definitivo
 29,2025,Málaga,01,43.5,,1791183,341229,Definitivo,,Definitivo,Definitivo
-29,2026,Málaga,01,,,1813066,356632,,,Provisional,Provisional
+29,2026,Málaga,01,43.73,,1814538,358101,Definitivo,,Definitivo,Definitivo
 30,2002,Murcia,14,37.16,15531,1206619,76194,Definitivo,Definitivo,Definitivo,Definitivo
 30,2003,Murcia,14,37.2,16376,1242632,102941,Definitivo,Definitivo,Definitivo,Definitivo
 30,2004,Murcia,14,37.26,17152,1276812,127051,Definitivo,Definitivo,Definitivo,Definitivo
@@ -748,7 +748,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 30,2023,Murcia,14,41.34,25532,1551692,236766,Definitivo,Definitivo,Definitivo,Definitivo
 30,2024,Murcia,14,41.58,26817,1568492,241494,Definitivo,Provisional,Definitivo,Definitivo
 30,2025,Murcia,14,41.82,28087,1586989,252671,Definitivo,Avance,Definitivo,Definitivo
-30,2026,Murcia,14,,,1605908,264127,,,Provisional,Provisional
+30,2026,Murcia,14,42.06,,1605838,264166,Definitivo,,Definitivo,Definitivo
 31,2002,Navarra,15,41,22841,557454,26120,Definitivo,Definitivo,Definitivo,Definitivo
 31,2003,Navarra,15,41.02,23848,567888,34124,Definitivo,Definitivo,Definitivo,Definitivo
 31,2004,Navarra,15,41.06,25096,576346,39992,Definitivo,Definitivo,Definitivo,Definitivo
@@ -773,7 +773,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 31,2023,Navarra,15,43.85,37020,672155,80941,Definitivo,Definitivo,Definitivo,Definitivo
 31,2024,Navarra,15,44.05,38816,678333,85891,Definitivo,Provisional,Definitivo,Definitivo
 31,2025,Navarra,15,44.22,40421,683854,90049,Definitivo,Avance,Definitivo,Definitivo
-31,2026,Navarra,15,,,690061,93997,,,Provisional,Provisional
+31,2026,Navarra,15,44.41,,689970,93892,Definitivo,,Definitivo,Definitivo
 32,2002,Ourense,12,46.72,13398,338166,7771,Definitivo,Definitivo,Definitivo,Definitivo
 32,2003,Ourense,12,47.02,14158,337302,8964,Definitivo,Definitivo,Definitivo,Definitivo
 32,2004,Ourense,12,47.27,14803,336018,9821,Definitivo,Definitivo,Definitivo,Definitivo
@@ -798,7 +798,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 32,2023,Ourense,12,51.23,29518,304563,19483,Definitivo,Definitivo,Definitivo,Definitivo
 32,2024,Ourense,12,51.33,30965,304467,21531,Definitivo,Provisional,Definitivo,Definitivo
 32,2025,Ourense,12,51.38,,305278,24134,Definitivo,,Definitivo,Definitivo
-32,2026,Ourense,12,,,306541,26837,,,Provisional,Provisional
+32,2026,Ourense,12,51.37,,306665,27063,Definitivo,,Definitivo,Definitivo
 33,2002,Asturias,03,44,15188,1062796,14230,Definitivo,Definitivo,Definitivo,Definitivo
 33,2003,Asturias,03,44.29,16039,1062320,18460,Definitivo,Definitivo,Definitivo,Definitivo
 33,2004,Asturias,03,44.56,17055,1062408,21835,Definitivo,Definitivo,Definitivo,Definitivo
@@ -823,7 +823,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 33,2023,Asturias,03,49.3,28103,1006060,53572,Definitivo,Definitivo,Definitivo,Definitivo
 33,2024,Asturias,03,49.47,29400,1009599,60330,Definitivo,Provisional,Definitivo,Definitivo
 33,2025,Asturias,03,49.59,30683,1015128,68989,Definitivo,Avance,Definitivo,Definitivo
-33,2026,Asturias,03,,,1021590,77759,,,Provisional,Provisional
+33,2026,Asturias,03,49.7,,1022524,78366,Definitivo,,Definitivo,Definitivo
 34,2002,Palencia,07,43.49,17422,173745,1630,Definitivo,Definitivo,Definitivo,Definitivo
 34,2003,Palencia,07,43.84,18695,173246,2182,Definitivo,Definitivo,Definitivo,Definitivo
 34,2004,Palencia,07,44.13,19805,172692,2766,Definitivo,Definitivo,Definitivo,Definitivo
@@ -848,7 +848,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 34,2023,Palencia,07,48.82,32140,157787,8581,Definitivo,Definitivo,Definitivo,Definitivo
 34,2024,Palencia,07,48.99,35007,158063,9694,Definitivo,Provisional,Definitivo,Definitivo
 34,2025,Palencia,07,49.06,,158702,11234,Definitivo,,Definitivo,Definitivo
-34,2026,Palencia,07,,,160116,13159,,,Provisional,Provisional
+34,2026,Palencia,07,49.09,,160312,13263,Definitivo,,Definitivo,Definitivo
 35,2002,Las Palmas,05,35.95,17258,892640,53382,Definitivo,Definitivo,Definitivo,Definitivo
 35,2003,Las Palmas,05,36.18,17850,919570,68997,Definitivo,Definitivo,Definitivo,Definitivo
 35,2004,Las Palmas,05,36.44,18123,943646,81900,Definitivo,Definitivo,Definitivo,Definitivo
@@ -873,7 +873,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 35,2023,Las Palmas,05,43.37,24293,1145843,154129,Definitivo,Definitivo,Definitivo,Definitivo
 35,2024,Las Palmas,05,43.67,25937,1159890,162853,Definitivo,Provisional,Definitivo,Definitivo
 35,2025,Las Palmas,05,43.96,,1171547,171235,Definitivo,,Definitivo,Definitivo
-35,2026,Las Palmas,05,,,1181345,174505,,,Provisional,Provisional
+35,2026,Las Palmas,05,44.28,,1182852,176205,Definitivo,,Definitivo,Definitivo
 36,2002,Pontevedra,12,40.58,14137,905270,13629,Definitivo,Definitivo,Definitivo,Definitivo
 36,2003,Pontevedra,12,40.86,15128,911201,17976,Definitivo,Definitivo,Definitivo,Definitivo
 36,2004,Pontevedra,12,41.14,16376,916516,21535,Definitivo,Definitivo,Definitivo,Definitivo
@@ -898,7 +898,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 36,2023,Pontevedra,12,46.76,27177,946710,44928,Definitivo,Definitivo,Definitivo,Definitivo
 36,2024,Pontevedra,12,47.06,28988,947869,48931,Definitivo,Provisional,Definitivo,Definitivo
 36,2025,Pontevedra,12,47.34,,947818,53226,Definitivo,,Definitivo,Definitivo
-36,2026,Pontevedra,12,,,950520,57989,,,Provisional,Provisional
+36,2026,Pontevedra,12,47.59,,951316,58781,Definitivo,,Definitivo,Definitivo
 37,2002,Salamanca,07,43.74,14618,345107,5173,Definitivo,Definitivo,Definitivo,Definitivo
 37,2003,Salamanca,07,43.98,15779,345560,6956,Definitivo,Definitivo,Definitivo,Definitivo
 37,2004,Salamanca,07,44.2,16590,345714,8462,Definitivo,Definitivo,Definitivo,Definitivo
@@ -923,7 +923,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 37,2023,Salamanca,07,48.83,29204,327089,18606,Definitivo,Definitivo,Definitivo,Definitivo
 37,2024,Salamanca,07,49.05,29363,327552,20518,Definitivo,Provisional,Definitivo,Definitivo
 37,2025,Salamanca,07,49.2,,328446,22863,Definitivo,,Definitivo,Definitivo
-37,2026,Salamanca,07,,,330246,25406,,,Provisional,Provisional
+37,2026,Salamanca,07,49.32,,330309,25530,Definitivo,,Definitivo,Definitivo
 38,2002,Santa Cruz de Tenerife,05,37.82,16328,811206,54181,Definitivo,Definitivo,Definitivo,Definitivo
 38,2003,Santa Cruz de Tenerife,05,38.04,17073,836123,67074,Definitivo,Definitivo,Definitivo,Definitivo
 38,2004,Santa Cruz de Tenerife,05,38.29,17824,860609,79366,Definitivo,Definitivo,Definitivo,Definitivo
@@ -948,7 +948,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 38,2023,Santa Cruz de Tenerife,05,44.2,24027,1067173,160394,Definitivo,Definitivo,Definitivo,Definitivo
 38,2024,Santa Cruz de Tenerife,05,44.48,25847,1078864,166499,Definitivo,Provisional,Definitivo,Definitivo
 38,2025,Santa Cruz de Tenerife,05,44.74,,1087319,171377,Definitivo,,Definitivo,Definitivo
-38,2026,Santa Cruz de Tenerife,05,,,1094929,174308,,,Provisional,Provisional
+38,2026,Santa Cruz de Tenerife,05,45.03,,1096779,176336,Definitivo,,Definitivo,Definitivo
 39,2002,Cantabria,06,41.84,17099,536289,9521,Definitivo,Definitivo,Definitivo,Definitivo
 39,2003,Cantabria,06,42.04,17801,541645,12734,Definitivo,Definitivo,Definitivo,Definitivo
 39,2004,Cantabria,06,42.2,18744,548009,16096,Definitivo,Definitivo,Definitivo,Definitivo
@@ -973,7 +973,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 39,2023,Cantabria,06,46.57,28334,588387,41711,Definitivo,Definitivo,Definitivo,Definitivo
 39,2024,Cantabria,06,46.85,30011,590851,44760,Definitivo,Provisional,Definitivo,Definitivo
 39,2025,Cantabria,06,47.1,31266,593623,48359,Definitivo,Avance,Definitivo,Definitivo
-39,2026,Cantabria,06,,,597089,51540,,,Provisional,Provisional
+39,2026,Cantabria,06,47.33,,597389,51889,Definitivo,,Definitivo,Definitivo
 40,2002,Segovia,07,43.24,17737,147631,5591,Definitivo,Definitivo,Definitivo,Definitivo
 40,2003,Segovia,07,43.28,18650,149643,7776,Definitivo,Definitivo,Definitivo,Definitivo
 40,2004,Segovia,07,43.31,19416,151733,9649,Definitivo,Definitivo,Definitivo,Definitivo
@@ -998,7 +998,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 40,2023,Segovia,07,46.41,28277,155332,20015,Definitivo,Definitivo,Definitivo,Definitivo
 40,2024,Segovia,07,46.59,29902,156620,21570,Definitivo,Provisional,Definitivo,Definitivo
 40,2025,Segovia,07,46.65,,158251,23117,Definitivo,,Definitivo,Definitivo
-40,2026,Segovia,07,,,160493,24676,,,Provisional,Provisional
+40,2026,Segovia,07,46.7,,160526,24752,Definitivo,,Definitivo,Definitivo
 41,2002,Sevilla,01,37.24,14323,1732697,17219,Definitivo,Definitivo,Definitivo,Definitivo
 41,2003,Sevilla,01,37.49,15373,1748400,23230,Definitivo,Definitivo,Definitivo,Definitivo
 41,2004,Sevilla,01,37.69,16309,1764493,28814,Definitivo,Definitivo,Definitivo,Definitivo
@@ -1023,7 +1023,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 41,2023,Sevilla,01,42.45,24865,1959394,90197,Definitivo,Definitivo,Definitivo,Definitivo
 41,2024,Sevilla,01,42.76,26561,1968624,97579,Definitivo,Provisional,Definitivo,Definitivo
 41,2025,Sevilla,01,43.05,,1977664,108200,Definitivo,,Definitivo,Definitivo
-41,2026,Sevilla,01,,,1996754,124091,,,Provisional,Provisional
+41,2026,Sevilla,01,43.3,,1997757,125086,Definitivo,,Definitivo,Definitivo
 42,2002,Soria,07,45.45,17775,90378,2420,Definitivo,Definitivo,Definitivo,Definitivo
 42,2003,Soria,07,45.49,18825,91119,3579,Definitivo,Definitivo,Definitivo,Definitivo
 42,2004,Soria,07,45.57,20172,91778,4354,Definitivo,Definitivo,Definitivo,Definitivo
@@ -1048,7 +1048,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 42,2023,Soria,07,47.63,31524,89528,10363,Definitivo,Definitivo,Definitivo,Definitivo
 42,2024,Soria,07,47.7,32514,90073,11151,Definitivo,Provisional,Definitivo,Definitivo
 42,2025,Soria,07,47.8,,90183,11808,Definitivo,,Definitivo,Definitivo
-42,2026,Soria,07,,,90828,12649,,,Provisional,Provisional
+42,2026,Soria,07,47.8,,90923,12769,Definitivo,,Definitivo,Definitivo
 43,2002,Tarragona,09,40.58,23728,613031,30506,Definitivo,Definitivo,Definitivo,Definitivo
 43,2003,Tarragona,09,40.49,24375,636614,45851,Definitivo,Definitivo,Definitivo,Definitivo
 43,2004,Tarragona,09,40.43,25960,661094,60731,Definitivo,Definitivo,Definitivo,Definitivo
@@ -1073,7 +1073,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 43,2023,Tarragona,09,43.43,34548,848592,151436,Definitivo,Definitivo,Definitivo,Definitivo
 43,2024,Tarragona,09,43.62,36302,861744,158807,Definitivo,Provisional,Definitivo,Definitivo
 43,2025,Tarragona,09,43.8,,875530,167655,Definitivo,,Definitivo,Definitivo
-43,2026,Tarragona,09,,,890164,175931,,,Provisional,Provisional
+43,2026,Tarragona,09,44,,890683,176427,Definitivo,,Definitivo,Definitivo
 44,2002,Teruel,02,45.12,19449,135730,3526,Definitivo,Definitivo,Definitivo,Definitivo
 44,2003,Teruel,02,45.07,19843,137487,5914,Definitivo,Definitivo,Definitivo,Definitivo
 44,2004,Teruel,02,45.07,20739,138393,7371,Definitivo,Definitivo,Definitivo,Definitivo
@@ -1098,7 +1098,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 44,2023,Teruel,02,46.56,32264,135046,16692,Definitivo,Definitivo,Definitivo,Definitivo
 44,2024,Teruel,02,46.69,34030,135309,17372,Definitivo,Provisional,Definitivo,Definitivo
 44,2025,Teruel,02,46.7,,136091,18887,Definitivo,,Definitivo,Definitivo
-44,2026,Teruel,02,,,137209,20360,,,Provisional,Provisional
+44,2026,Teruel,02,46.68,,137495,20595,Definitivo,,Definitivo,Definitivo
 45,2002,Toledo,08,40.12,14670,543387,16626,Definitivo,Definitivo,Definitivo,Definitivo
 45,2003,Toledo,08,40.1,15653,558376,24436,Definitivo,Definitivo,Definitivo,Definitivo
 45,2004,Toledo,08,40.04,16049,574502,31081,Definitivo,Definitivo,Definitivo,Definitivo
@@ -1123,7 +1123,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 45,2023,Toledo,08,42.77,23313,731112,86998,Definitivo,Definitivo,Definitivo,Definitivo
 45,2024,Toledo,08,42.96,24534,743165,94306,Definitivo,Provisional,Definitivo,Definitivo
 45,2025,Toledo,08,43.11,,755081,101459,Definitivo,,Definitivo,Definitivo
-45,2026,Toledo,08,,,771701,109537,,,Provisional,Provisional
+45,2026,Toledo,08,43.19,,772892,110731,Definitivo,,Definitivo,Definitivo
 46,2002,Valencia/València,10,39.83,17562,2226431,75840,Definitivo,Definitivo,Definitivo,Definitivo
 46,2003,Valencia/València,10,39.88,18284,2275650,114162,Definitivo,Definitivo,Definitivo,Definitivo
 46,2004,Valencia/València,10,39.93,19138,2321592,147950,Definitivo,Definitivo,Definitivo,Definitivo
@@ -1148,7 +1148,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 46,2023,Valencia/València,10,43.92,28100,2656841,350686,Definitivo,Definitivo,Definitivo,Definitivo
 46,2024,Valencia/València,10,44.01,29449,2710808,395987,Definitivo,Provisional,Definitivo,Definitivo
 46,2025,Valencia/València,10,44.1,,2763996,439728,Definitivo,,Definitivo,Definitivo
-46,2026,Valencia/València,10,,,2807656,472845,,,Provisional,Provisional
+46,2026,Valencia/València,10,44.22,,2810016,475212,Definitivo,,Definitivo,Definitivo
 47,2002,Valladolid,07,41.21,18109,499631,7696,Definitivo,Definitivo,Definitivo,Definitivo
 47,2003,Valladolid,07,41.47,18869,503347,11258,Definitivo,Definitivo,Definitivo,Definitivo
 47,2004,Valladolid,07,41.72,19992,506393,14001,Definitivo,Definitivo,Definitivo,Definitivo
@@ -1173,7 +1173,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 47,2023,Valladolid,07,46.87,31473,521333,33352,Definitivo,Definitivo,Definitivo,Definitivo
 47,2024,Valladolid,07,47.06,33742,525116,37166,Definitivo,Provisional,Definitivo,Definitivo
 47,2025,Valladolid,07,47.26,,528644,40733,Definitivo,,Definitivo,Definitivo
-47,2026,Valladolid,07,,,533411,44848,,,Provisional,Provisional
+47,2026,Valladolid,07,47.4,,534136,45673,Definitivo,,Definitivo,Definitivo
 48,2002,Bizkaia,16,42.16,20565,1122667,16972,Definitivo,Definitivo,Definitivo,Definitivo
 48,2003,Bizkaia,16,42.42,21845,1125115,23386,Definitivo,Definitivo,Definitivo,Definitivo
 48,2004,Bizkaia,16,42.64,23073,1128049,30401,Definitivo,Definitivo,Definitivo,Definitivo
@@ -1198,7 +1198,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 48,2023,Bizkaia,16,46.68,38276,1153282,99097,Definitivo,Definitivo,Definitivo,Definitivo
 48,2024,Bizkaia,16,46.84,40031,1159368,107194,Definitivo,Provisional,Definitivo,Definitivo
 48,2025,Bizkaia,16,46.98,,1167233,114241,Definitivo,,Definitivo,Definitivo
-48,2026,Bizkaia,16,,,1173070,119968,,,Provisional,Provisional
+48,2026,Bizkaia,16,47.13,,1173730,120532,Definitivo,,Definitivo,Definitivo
 49,2002,Zamora,07,46.26,12754,198357,1608,Definitivo,Definitivo,Definitivo,Definitivo
 49,2003,Zamora,07,46.55,13709,197681,2254,Definitivo,Definitivo,Definitivo,Definitivo
 49,2004,Zamora,07,46.8,14799,196853,2903,Definitivo,Definitivo,Definitivo,Definitivo
@@ -1223,7 +1223,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 49,2023,Zamora,07,51.65,26487,166927,7601,Definitivo,Definitivo,Definitivo,Definitivo
 49,2024,Zamora,07,51.79,27767,166253,8569,Definitivo,Provisional,Definitivo,Definitivo
 49,2025,Zamora,07,51.91,,165564,9639,Definitivo,,Definitivo,Definitivo
-49,2026,Zamora,07,,,165576,10940,,,Provisional,Provisional
+49,2026,Zamora,07,51.93,,165766,11100,Definitivo,,Definitivo,Definitivo
 50,2002,Zaragoza,02,42.19,19546,867475,33541,Definitivo,Definitivo,Definitivo,Definitivo
 50,2003,Zaragoza,02,42.25,20722,878627,44850,Definitivo,Definitivo,Definitivo,Definitivo
 50,2004,Zaragoza,02,42.3,21912,887658,54453,Definitivo,Definitivo,Definitivo,Definitivo
@@ -1248,7 +1248,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 50,2023,Zaragoza,02,45.03,34702,979365,132426,Definitivo,Definitivo,Definitivo,Definitivo
 50,2024,Zaragoza,02,45.2,36445,987763,140214,Definitivo,Provisional,Definitivo,Definitivo
 50,2025,Zaragoza,02,45.3,,998443,147784,Definitivo,,Definitivo,Definitivo
-50,2026,Zaragoza,02,,,1011814,158303,,,Provisional,Provisional
+50,2026,Zaragoza,02,45.38,,1012521,159082,Definitivo,,Definitivo,Definitivo
 51,2002,Ceuta,18,34.68,14680,70874,3229,Definitivo,Definitivo,Definitivo,Definitivo
 51,2003,Ceuta,18,34.9,15593,71110,3162,Definitivo,Definitivo,Definitivo,Definitivo
 51,2004,Ceuta,18,35.12,16358,71542,3153,Definitivo,Definitivo,Definitivo,Definitivo
@@ -1273,7 +1273,7 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 51,2023,Ceuta,18,38.55,22432,83052,4912,Definitivo,Definitivo,Definitivo,Definitivo
 51,2024,Ceuta,18,38.92,23352,83179,4991,Definitivo,Provisional,Definitivo,Definitivo
 51,2025,Ceuta,18,39.25,24622,83567,5307,Definitivo,Avance,Definitivo,Definitivo
-51,2026,Ceuta,18,,,84199,5751,,,Provisional,Provisional
+51,2026,Ceuta,18,39.66,,84129,5720,Definitivo,,Definitivo,Definitivo
 52,2002,Melilla,19,33.68,14478,65901,6797,Definitivo,Definitivo,Definitivo,Definitivo
 52,2003,Melilla,19,33.9,15570,65390,5946,Definitivo,Definitivo,Definitivo,Definitivo
 52,2004,Melilla,19,34.04,16650,64754,4590,Definitivo,Definitivo,Definitivo,Definitivo
@@ -1298,4 +1298,4 @@ prov_code,year,provincia,ccaa_code,edad_media,pib_pc,poblacion,poblacion_extranj
 52,2023,Melilla,19,36.84,20446,85493,11327,Definitivo,Definitivo,Definitivo,Definitivo
 52,2024,Melilla,19,37.25,21266,85985,11119,Definitivo,Provisional,Definitivo,Definitivo
 52,2025,Melilla,19,37.66,22302,87067,12081,Definitivo,Avance,Definitivo,Definitivo
-52,2026,Melilla,19,,,86906,11604,,,Provisional,Provisional
+52,2026,Melilla,19,38.09,,86715,11381,Definitivo,,Definitivo,Definitivo

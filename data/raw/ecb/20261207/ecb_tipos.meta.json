@@ -1,0 +1,34 @@
+{
+ "source": "BCE",
+ "dataset": "ecb_tipos",
+ "requests": {
+  "euribor_12m": {
+   "url": "https://data-api.ecb.europa.eu/service/data/FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA?format=csvdata&startPeriod=2002-01",
+   "last_modified": "Tue, 1 Dec 2026 06:11:12 GMT",
+   "rows": 299
+  },
+  "tae_vivienda": {
+   "url": "https://data-api.ecb.europa.eu/service/data/MIR/M.ES.B.A2C.A.C.A.2250.EUR.N?format=csvdata&startPeriod=2002-01",
+   "last_modified": "Wed, 2 Dec 2026 09:00:00 GMT",
+   "rows": 286
+  },
+  "tedr_vivienda": {
+   "url": "https://data-api.ecb.europa.eu/service/data/MIR/M.ES.B.A2C.A.R.A.2250.EUR.N?format=csvdata&startPeriod=2002-01",
+   "last_modified": "Wed, 2 Dec 2026 09:00:00 GMT",
+   "rows": 298
+  }
+ },
+ "series_ids": [
+  "FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA",
+  "MIR/M.ES.B.A2C.A.C.A.2250.EUR.N",
+  "MIR/M.ES.B.A2C.A.R.A.2250.EUR.N"
+ ],
+ "mode": "full",
+ "retrieved_at": "2026-12-07T19:37:47Z",
+ "licence": "BCE: reutilización permitida citando la fuente",
+ "content_sha256": "3418bb4a3a12e63eab5ed6eb44a9ebf660cb9c782bc9cb664ae6530ff7b8cdf9",
+ "previous_snapshot": "data/raw/ecb/20261121/ecb_tipos.json.gz",
+ "file": "ecb_tipos.json.gz",
+ "file_sha256": "d8731a112a8e79d6f03e2e6f6b3e72bf76093ccc04abf2fac3c9a24ea2de9136",
+ "bytes": 5454
+}
